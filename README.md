@@ -1,2 +1,2 @@
-# smallboy
+# Smallboy
 Custom Gameboy emulator
